@@ -1,0 +1,17 @@
+{
+  "name": "Nexora Digital Studio",
+  "short_name": "Nexora",
+  "description": "A digital creative studio for modern websites and creative experiences.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111116",
+  "theme_color": "#b48aff",
+  "icons": [
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
